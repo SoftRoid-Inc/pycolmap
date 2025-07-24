@@ -176,6 +176,8 @@ void init_sfm(py::module& m) {
                            &Opts::ba_global_max_refinements)
             .def_readwrite("ba_global_max_refinement_change",
                            &Opts::ba_global_max_refinement_change)
+            .def_readwrite("sphere_camera",
+                            &Opts::sphere_camera)
             .def_readwrite("snapshot_path", &Opts::snapshot_path)
             .def_readwrite("snapshot_images_freq", &Opts::snapshot_images_freq)
             .def_readwrite("image_names", &Opts::image_names)
